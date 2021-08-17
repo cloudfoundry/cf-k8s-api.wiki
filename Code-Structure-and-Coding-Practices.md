@@ -1,5 +1,3 @@
-# Code Structure and Coding Practices
-
 ## Establish and document codebase conventions early and often
 As we build out the code base we should establish clear and well-documented conventions around naming, directory structure, common interfaces, etc. If adding a new convention will help your current work, then float it with other team members and then lock it in if the team agrees. 
 
